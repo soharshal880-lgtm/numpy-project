@@ -1,0 +1,10 @@
+describe(): Generates descriptive statistics of DataFrame columns, including count, mean, standard deviation, min, max, and quartiles (25th, 50th/median, 75th percentile).
+mean(): Calculates the arithmetic mean (average) of values.
+median(): Calculates the median (middle value) of values.
+mode(): Calculates the mode (most frequent value) of values.
+std(): Calculates the standard deviation, a measure of data dispersion.
+var(): Calculates the variance, the square of the standard deviation.
+min(): and max(): Return the minimum and maximum values, respectively.
+count(): Returns the number of non-null values.
+sum(): Calculates the sum of values.
+quantile(): Calculates the specified quantile(s) of values

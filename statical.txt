@@ -1,0 +1,32 @@
+📌 Hard Statistics Questions (Mean, Median, Mode)
+1. Mean Questions
+
+1️⃣ Five students scored: [56, 72, 91, 63, 84]. Find the mean.
+2️⃣ Marks: [45, 55, 65, 75, 85, 95]. Calculate mean.
+3️⃣ [120, 150, 180, 210, 240] → Find mean.
+4️⃣ [10, 20, 30, 40, 50, 60, 70, 80, 90] → Calculate mean.
+5️⃣ [34, 67, 23, 89, 45, 56] → Find mean.
+
+2. Median Questions
+
+6️⃣ [45, 67, 23, 89, 56] → Find median.
+7️⃣ [12, 15, 20, 25, 30, 35] → Find median.
+8️⃣ [100, 200, 150, 50, 75, 125] → Find median.
+9️⃣ [7, 5, 3, 1, 9, 11, 13] → Find median.
+🔟 [88, 76, 90, 65, 80, 85, 95, 100] → Find median.
+
+3. Mode Questions
+
+1️⃣1️⃣ [80, 70, 90, 80, 60, 90, 80] → Find mode.
+1️⃣2️⃣ [10, 15, 10, 20, 15, 10] → Find mode.
+1️⃣3️⃣ [5, 8, 5, 9, 5, 10, 8] → Find mode.
+1️⃣4️⃣ [45, 50, 55, 45, 60, 50, 45] → Find mode.
+1️⃣5️⃣ [12, 15, 18, 12, 20, 12, 15] → Find mode.
+
+4. Mixed (Mean, Median, Mode)
+
+1️⃣6️⃣ [5, 10, 15, 10, 5, 20, 10] → Find mean, median, mode.
+1️⃣7️⃣ [80, 90, 100, 80, 70, 90, 80] → Find mean, median, mode.
+1️⃣8️⃣ [55, 65, 75, 85, 95, 55] → Find mean, median, mode.
+1️⃣9️⃣ [34, 67, 23, 89, 56, 34] → Find mean, median, mode.
+2️⃣0️⃣ [40, 50, 60, 70, 80, 90, 50] → Find mean, median, mode.
